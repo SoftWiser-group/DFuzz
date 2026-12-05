@@ -1,0 +1,15 @@
+# Packages added to the NGC image nvcr.io/nvidia/pytorch:25.04-py3 (installed into work/pylib/ngc2504).
+SQLAlchemy==2.1.5
+alembic==1.20.0
+annotated-doc==0.0.5
+colorlog==6.12.0
+hf-xet==1.7.0
+huggingface_hub==1.33.0
+megatron-core==0.19.2
+optuna==5.0.0
+regex==2025.11.3
+safetensors==0.8.0
+shellingham==1.5.4
+tokenizers==0.23.1
+transformers==5.17.0
+typer==0.27.3

@@ -1,0 +1,127 @@
+instance,framework,model,corpus,environment
+liger.gemma.geglu,Liger Kernel,gemma,fineweb_edu/llama32k,core
+liger.gemma2.all,Liger Kernel,gemma2,fineweb_edu/llama32k,core
+liger.gemma2.flce,Liger Kernel,gemma2,fineweb_edu/llama32k,core
+liger.gemma2.geglu,Liger Kernel,gemma2,fineweb_edu/llama32k,core
+liger.gemma2.rms_norm,Liger Kernel,gemma2,fineweb_edu/llama32k,core
+liger.gemma2.rope,Liger Kernel,gemma2,fineweb_edu/llama32k,core
+liger.gemma3.all,Liger Kernel,gemma3,fineweb_edu/llama32k,core
+liger.gemma3.flce,Liger Kernel,gemma3,fineweb_edu/llama32k,core
+liger.gemma3.geglu,Liger Kernel,gemma3,fineweb_edu/llama32k,core
+liger.gemma3.rms_norm,Liger Kernel,gemma3,fineweb_edu/llama32k,core
+liger.gemma3.rope,Liger Kernel,gemma3,fineweb_edu/llama32k,core
+liger.glm4.all,Liger Kernel,glm4,fineweb_edu/llama32k,core
+liger.glm4.cross_entropy,Liger Kernel,glm4,fineweb_edu/llama32k,core
+liger.glm4.flce,Liger Kernel,glm4,fineweb_edu/llama32k,core
+liger.glm4.rms_norm,Liger Kernel,glm4,fineweb_edu/llama32k,core
+liger.glm4.swiglu,Liger Kernel,glm4,fineweb_edu/llama32k,core
+liger.granite.all,Liger Kernel,granite,fineweb_edu/llama32k,core
+liger.granite.cross_entropy,Liger Kernel,granite,fineweb_edu/llama32k,core
+liger.granite.rms_norm,Liger Kernel,granite,fineweb_edu/llama32k,core
+liger.granite.rope,Liger Kernel,granite,fineweb_edu/llama32k,core
+liger.granite.swiglu,Liger Kernel,granite,fineweb_edu/llama32k,core
+liger.kernel.fused_add_rms_norm,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.kernel.layer_norm,Liger Kernel,gpt2,fineweb_edu/llama32k,core
+liger.kernel.softmax,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.llama.all,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.llama.all_checkpoint,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.llama.cross_entropy,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.llama.flce,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.llama.rms_norm,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.llama.rope,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.llama.swiglu,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.ce_tvd,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.cosine_distill,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.cpo,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.dpo,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.fl_jsd,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.fl_kl_div,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.grpo,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.jsd,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.jsd_distill,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.kl_div,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.kto,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.orpo,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.simpo,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.loss.tvd,Liger Kernel,llama,fineweb_edu/llama32k,core
+liger.mistral.all,Liger Kernel,mistral,fineweb_edu/llama32k,core
+liger.mistral.flce,Liger Kernel,mistral,fineweb_edu/llama32k,core
+liger.mistral.rms_norm,Liger Kernel,mistral,fineweb_edu/llama32k,core
+liger.mistral.rope,Liger Kernel,mistral,fineweb_edu/llama32k,core
+liger.mistral.swiglu,Liger Kernel,mistral,fineweb_edu/llama32k,core
+liger.mixtral.cross_entropy,Liger Kernel,mixtral,fineweb_edu/llama32k,core
+liger.mixtral.flce,Liger Kernel,mixtral,fineweb_edu/llama32k,core
+liger.mixtral.rms_norm,Liger Kernel,mixtral,fineweb_edu/llama32k,core
+liger.mixtral.rope,Liger Kernel,mixtral,fineweb_edu/llama32k,core
+liger.nemotron.all,Liger Kernel,nemotron,fineweb_edu/llama32k,core
+liger.nemotron.cross_entropy,Liger Kernel,nemotron,fineweb_edu/llama32k,core
+liger.nemotron.flce,Liger Kernel,nemotron,fineweb_edu/llama32k,core
+liger.nemotron.relu_squared,Liger Kernel,nemotron,fineweb_edu/llama32k,core
+liger.olmo2.all,Liger Kernel,olmo2,fineweb_edu/llama32k,core
+liger.olmo2.flce,Liger Kernel,olmo2,fineweb_edu/llama32k,core
+liger.olmo2.rms_norm,Liger Kernel,olmo2,fineweb_edu/llama32k,core
+liger.olmo2.rms_norm@trainer,Liger Kernel,olmo2,fineweb_edu/llama32k,core
+liger.olmo2.rope,Liger Kernel,olmo2,fineweb_edu/llama32k,core
+liger.olmo2.swiglu,Liger Kernel,olmo2,fineweb_edu/llama32k,core
+liger.phi3.all,Liger Kernel,phi3,fineweb_edu/llama32k,core
+liger.phi3.flce,Liger Kernel,phi3,fineweb_edu/llama32k,core
+liger.phi3.rms_norm,Liger Kernel,phi3,fineweb_edu/llama32k,core
+liger.phi3.rope,Liger Kernel,phi3,fineweb_edu/llama32k,core
+liger.phi3.swiglu,Liger Kernel,phi3,fineweb_edu/llama32k,core
+liger.qwen2.all,Liger Kernel,qwen2,fineweb_edu/qwen2_152k,core
+liger.qwen2.cross_entropy,Liger Kernel,qwen2,fineweb_edu/qwen2_152k,core
+liger.qwen2.flce,Liger Kernel,qwen2,fineweb_edu/qwen2_152k,core
+liger.qwen2.rms_norm,Liger Kernel,qwen2,fineweb_edu/qwen2_152k,core
+liger.qwen2.rope,Liger Kernel,qwen2,fineweb_edu/qwen2_152k,core
+liger.qwen2.swiglu,Liger Kernel,qwen2,fineweb_edu/qwen2_152k,core
+liger.qwen3.all,Liger Kernel,qwen3,fineweb_edu/llama32k,core
+liger.qwen3.flce,Liger Kernel,qwen3,fineweb_edu/llama32k,core
+liger.qwen3.rms_norm,Liger Kernel,qwen3,fineweb_edu/llama32k,core
+liger.qwen3.rms_norm@trainer,Liger Kernel,qwen3,fineweb_edu/llama32k,core
+liger.qwen3.rope,Liger Kernel,qwen3,fineweb_edu/llama32k,core
+liger.qwen3.swiglu,Liger Kernel,qwen3,fineweb_edu/llama32k,core
+liger.qwen3_moe.all,Liger Kernel,qwen3_moe,fineweb_edu/llama32k,core
+liger.qwen3_moe.flce,Liger Kernel,qwen3_moe,fineweb_edu/llama32k,core
+liger.qwen3_moe.rms_norm,Liger Kernel,qwen3_moe,fineweb_edu/llama32k,core
+liger.qwen3_moe.rms_norm@trainer,Liger Kernel,qwen3_moe,fineweb_edu/llama32k,core
+liger.qwen3_moe.rope,Liger Kernel,qwen3_moe,fineweb_edu/llama32k,core
+liger.qwen3_moe.swiglu,Liger Kernel,qwen3_moe,fineweb_edu/llama32k,core
+liger.smollm3.all,Liger Kernel,smollm3,fineweb_edu/llama32k,core
+liger.smollm3.cross_entropy,Liger Kernel,smollm3,fineweb_edu/llama32k,core
+liger.smollm3.flce,Liger Kernel,smollm3,fineweb_edu/llama32k,core
+liger.smollm3.rms_norm,Liger Kernel,smollm3,fineweb_edu/llama32k,core
+liger.smollm3.rope,Liger Kernel,smollm3,fineweb_edu/llama32k,core
+liger.smollm3.swiglu,Liger Kernel,smollm3,fineweb_edu/llama32k,core
+megatron.bias_dropout,Megatron-LM,gpt2,fineweb_edu/llama32k,ngc
+megatron.bias_gelu,Megatron-LM,gpt2,fineweb_edu/llama32k,ngc
+megatron.bias_swiglu,Megatron-LM,llama,fineweb_edu/llama32k,ngc
+megatron.cross_entropy,Megatron-LM,gpt2,fineweb_edu/llama32k,ngc
+megatron.cross_entropy_te,Megatron-LM,gpt2,fineweb_edu/llama32k,ngc
+megatron.fused_adam,Megatron-LM,llama,fineweb_edu/llama32k,core
+megatron.grad_acc,Megatron-LM,gpt2,fineweb_edu/llama32k,ngc
+megatron.masked_softmax,Megatron-LM,gpt2,fineweb_edu/llama32k,ngc
+megatron.persist_ln,Megatron-LM,gpt2,fineweb_edu/llama32k,ngc
+megatron.rope,Megatron-LM,llama,fineweb_edu/llama32k,ngc
+megatron.te_spec,Megatron-LM,llama,fineweb_edu/llama32k,ngc
+megatron.te_spec_gpt2,Megatron-LM,gpt2,fineweb_edu/llama32k,ngc
+megatron_fn.bias_gelu,Megatron-LM,gpt2,fineweb_edu/llama32k,core
+attn.flex,PyTorch,llama,fineweb_edu/llama32k,core
+attn.sdpa,PyTorch,llama,fineweb_edu/llama32k,core
+attn.sdpa_efficient,PyTorch,llama,fineweb_edu/llama32k,core
+attn.sdpa_flash,PyTorch,llama,fineweb_edu/llama32k,core
+attn.sdpa_math,PyTorch,llama,fineweb_edu/llama32k,core
+compile.inductor,PyTorch,llama,fineweb_edu/llama32k,core
+compile.max_autotune,PyTorch,llama,fineweb_edu/llama32k,core
+optim.torch_foreach,PyTorch,llama,fineweb_edu/llama32k,core
+optim.torch_fused,PyTorch,llama,fineweb_edu/llama32k,core
+unsloth.llama.all,Unsloth,llama,fineweb_edu/llama32k,unsloth
+unsloth.llama.all_nogc,Unsloth,llama,fineweb_edu/llama32k,unsloth
+unsloth.llama.cross_entropy,Unsloth,llama,fineweb_edu/llama32k,unsloth
+unsloth.llama.rms_norm,Unsloth,llama,fineweb_edu/llama32k,unsloth
+unsloth.llama.rope,Unsloth,llama,fineweb_edu/llama32k,unsloth
+cce.compile,Cut Cross-Entropy,llama,fineweb_edu/llama32k,core
+cce.default,Cut Cross-Entropy,llama,fineweb_edu/llama32k,core
+cce.exact,Cut Cross-Entropy,llama,fineweb_edu/llama32k,core
+optim.bnb_adamw32bit,bitsandbytes,llama,fineweb_edu/llama32k,core
+optim.bnb_adamw8bit,bitsandbytes,llama,fineweb_edu/llama32k,core
+optim.bnb_paged8bit,bitsandbytes,llama,fineweb_edu/llama32k,core

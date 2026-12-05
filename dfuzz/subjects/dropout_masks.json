@@ -1,0 +1,27 @@
+{
+ "rule": "subjects whose optimized path draws dropout masks of its own, ignores dropout, or rejects it in some precision / attention variant; all experiments hold dropout at 0",
+ "subjects": {
+  "attn.flex": "eager_fp32=unsupported,sdpa_fp32=unsupported",
+  "attn.sdpa": "eager_fp32=own_masks,sdpa_fp32=own_masks",
+  "attn.sdpa_efficient": "eager_fp32=own_masks,sdpa_fp32=own_masks",
+  "attn.sdpa_flash": "eager_bf16-pure=own_masks,eager_fp32=no_baseline,sdpa_bf16-pure=own_masks,sdpa_fp32=no_baseline",
+  "attn.sdpa_math": "eager_bf16-amp=same_masks,eager_bf16-pure=own_masks,eager_fp16-amp=same_masks,eager_fp32=same_masks,sdpa_bf16-pure=own_masks,sdpa_fp32=same_masks",
+  "compile.inductor": "eager_fp32=own_masks,sdpa_fp32=same_masks",
+  "compile.max_autotune": "eager_fp32=own_masks,sdpa_fp32=same_masks",
+  "liger.gemma2.all": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=same_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.gemma2.rope": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=own_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.gemma3.all": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=same_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.gemma3.rope": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=own_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.granite.all": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=own_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.granite.rope": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=own_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.llama.all": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=same_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.llama.rope": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=own_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.phi3.all": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=same_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.phi3.rope": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=own_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.qwen3.all": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=same_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "liger.qwen3_moe.all": "eager_bf16-amp=own_masks,eager_bf16-pure=same_masks,eager_fp16-amp=same_masks,eager_fp32=same_masks,sdpa_bf16-pure=same_masks,sdpa_fp32=same_masks",
+  "megatron.bias_dropout": "sdpa_bf16-pure=own_masks,sdpa_fp16-amp=own_masks,sdpa_fp32=own_masks",
+  "unsloth.llama.all": "eager_fp32=own_masks,sdpa_fp32=same_masks",
+  "unsloth.llama.all_nogc": "eager_fp32=own_masks,sdpa_fp32=same_masks"
+ }
+}
